@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0692-top-k-frequent-words) |
 | [0705-design-hashset](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0767-reorganize-string](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0767-reorganize-string) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [3046-split-the-array](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/3046-split-the-array) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## String
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1405-longest-happy-string](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/1405-longest-happy-string) |
 | [1598-crawler-log-folder](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/1598-crawler-log-folder) |
 | [2390-removing-stars-from-a-string](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 ## Sorting
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Prefix Sum
 |  |

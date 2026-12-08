@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0692-top-k-frequent-words) |
 | [0705-design-hashset](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0767-reorganize-string](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0767-reorganize-string) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [3046-split-the-array](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/3046-split-the-array) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0739-daily-temperatures](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0912-sort-an-array](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0932-beautiful-array](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0932-beautiful-array) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0328-odd-even-linked-list) |
 | [0705-design-hashset](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0876-middle-of-the-linked-list](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Floyd's Cycle Finding Algorithm
@@ -462,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0705-design-hashset](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0933-number-of-recent-calls](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0933-number-of-recent-calls) |
 ## Simulation
 |  |
@@ -519,4 +523,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/himanshi-kumar/leetcode-solutions/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->

@@ -16,17 +16,19 @@
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
         List<Integer> res = new ArrayList<>();
-        inor(root,res);
+        inordl(root,res);
         return res;
+
         
     }
-    private void inor(TreeNode root, List<Integer> res){
+    public void inordl(TreeNode root , List<Integer> res){
         if(root==null){
             return;
         }
-        inor(root.left,res);
+        inordl(root.left,res);
         res.add(root.val);
-        inor(root.right,res);
+        inordl(root.right,res);
+        
 
     }
 }
